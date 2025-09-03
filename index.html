@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر الخضروات والفواكه</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>متجر الخضروات والفواكه</h1>
+        <nav>
+            <a href="orders.html" class="nav-link">الطلبات السابقة</a>
+            <button id="admin-login-btn" class="nav-link admin-btn">دخول المسؤول</button>
+        </nav>
+        <div class="search-container">
+            <input type="text" id="search" placeholder="ابحث عن منتج...">
+            <button id="search-btn">🔍</button>
+        </div>
+        <div class="cart-icon" id="cart-toggle">🛒 <span id="cart-count">0</span></div>
+    </header>
+
+    <main>
+        <section id="products" class="products-grid">
+            <!-- المنتجات ستُضاف هنا عبر JavaScript -->
+        </section>
+    </main>
+
+    <aside id="cart" class="cart-sidebar">
+        <h2>عربة التسوق</h2>
+        <div id="cart-items"></div>
+        <div class="cart-total">
+            <p>المجموع: <span id="total">0</span> ريال</p>
+        </div>
+        <button id="checkout-btn">الدفع</button>
+    </aside>
+
+    <div id="payment-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>الدفع عبر فيزا كارت</h2>
+            <form id="payment-form">
+                <input type="text" placeholder="رقم البطاقة" required>
+                <input type="text" placeholder="تاريخ الانتهاء (MM/YY)" required>
+                <input type="text" placeholder="CVV" required>
+                <button type="submit">ادفع الآن</button>
+            </form>
+        </div>
+    </div>
+
+
+    <div id="admin-login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>دخول المسؤول</h2>
+            <form id="admin-login-form">
+                <input type="text" placeholder="اسم المستخدم" id="admin-username" required>
+                <input type="password" placeholder="كلمة المرور" id="admin-password" required>
+                <button type="submit">دخول</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

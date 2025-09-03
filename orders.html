@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الطلبات السابقة - متجر الخضروات والفواكه</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>الطلبات السابقة</h1>
+        <div class="header-actions">
+            <button id="refresh-orders" class="refresh-btn" title="تحديث الطلبات">🔄</button>
+            <a href="index.html" class="back-link">العودة إلى المتجر</a>
+        </div>
+    </header>
+
+    <main>
+        <div id="admin-login-section" class="admin-login-container">
+            <div class="login-card">
+                <h2>دخول المسؤول</h2>
+                <p>يجب تسجيل الدخول كمسؤول لعرض الطلبات السابقة</p>
+                <form id="orders-admin-login-form">
+                    <input type="text" placeholder="اسم المستخدم" id="orders-admin-username" required>
+                    <input type="password" placeholder="كلمة المرور" id="orders-admin-password" required>
+                    <button type="submit">دخول</button>
+                </form>
+                <a href="index.html" class="back-to-store">العودة إلى المتجر</a>
+            </div>
+        </div>
+
+        <section id="orders-section" class="orders-container" style="display: none;">
+            <h2>تاريخ الطلبات</h2>
+            <div id="orders-list"></div>
+        </section>
+    </main>
+
+    <script src="js/orders.js"></script>
+</body>
+</html>
